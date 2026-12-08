@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration - LearnHub</title>
+</head>
+
+<body style="background-color:rgb(253, 253, 200)">
+
+    <header>
+        <h1>LearnHub</h1>
+        <p>Student Course Portal</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="courses.html">Courses</a> |
+        <a href="course-details.html">Course Details</a> |
+        <a href="register.html">Register</a> |
+        <a href="about.html">About Us</a> |
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <h2 style="color:rgb(54, 99, 54)">Student Registration Form</h2>
+
+        <p>Please fill in your details to register for a course.</p>
+
+        <form action="#" method="post">
+
+            <h3>Personal Information</h3>
+
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname"
+                   placeholder="Enter your full name" required>
+            <br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter your phone number" required>
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            <p>Gender:</p>
+
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+
+            <hr>
+
+            <h3>Course Information</h3>
+
+            <label for="qualification">Educational Qualification:</label><br>
+
+            <select id="qualification" name="qualification" required>
+                <option value="">Select Qualification</option>
+                <option value="10th">10th</option>
+                <option value="12th">12th</option>
+                <option value="Diploma">Diploma</option>
+                <option value="UG">Undergraduate</option>
+                <option value="PG">Postgraduate</option>
+            </select>
+
+            <br><br>
+
+            <label for="course">Choose a Course:</label><br>
+
+            <select id="course" name="course" required>
+                <option value="">Select Course</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+            </select>
+
+            <br><br>
+
+            <p>Learning Mode:</p>
+
+            <input type="radio" id="online"
+                   name="learning_mode" value="Online" required>
+            <label for="online">Online</label>
+
+            <input type="radio" id="offline"
+                   name="learning_mode" value="Offline">
+            <label for="offline">Offline</label>
+
+            <br><br>
+
+            <input type="submit" value="Register Now">
+            <input type="reset" value="Clear Form">
+
+        </form>
+
+        <br>
+
+        <a href="index.html">Back to Home</a>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 LearnHub. All rights reserved.</p>
+        <p>Learn Today, Build Tomorrow.</p>
+    </footer>
+
+</body>
+</html>
